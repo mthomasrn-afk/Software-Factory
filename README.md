@@ -25,6 +25,16 @@ Keep the MIT notice with copies or substantial portions of these materials. CP09
 2. Preserve authorship, license, attribution, warranty and applicable NOTICE files. Mark modified covered works prominently with the changes and dates. For a changed binary distribution, supply matching preferred source, build and installation scripts and any required installation information. Update the download links and hashes for that version.
 3. Check release files with `sha256sum -c SHA256SUMS` from the release root. After publishing, verify the same files can be retrieved without signing in. Keep private maps, credentials, audit evidence and working environments out of releases.
 
+## Filesystem Link Readiness v2.0.0 — 2026-12-19
+
+**Operational successor for bounded standalone native Windows readiness; PASS_BOUNDED.** [Download the exact GPL-3.0-only source ZIP](https://github.com/mthomasrn-afk/Software-Factory/blob/main/Filesystem_Link_Readiness_v2.0.0.zip) (20,229 bytes; SHA-256 `50f13e2472f245f035f2ba431219e97cfa28b347895c232a80c2b003cae69ac6`). See the [checksum index](https://github.com/mthomasrn-afk/Software-Factory/blob/main/SHA256SUMS).
+
+For an otherwise authorized operation, select v2.0.0 for the three fixed synthetic fixtures in a trusted, newly owned temporary workspace. Extract the verified ZIP and run `python -B fslr.py --request-id native` with CPython 3.12.10 x64 on the qualified standard hosted Windows Server 2025 profile. Uses the Python standard library, NTFS and Windows system `cmd.exe`; no standalone-successor dependency on the incumbent controller, legacy envelopes, QHF, WP/WWQ, EP or NEBQ. Use the JSON receipt and exit code; junction-only evidence is not full readiness.
+
+Established scope: actual file and directory symlinks, junction, reparse/type/target checks, sentinel integrity, deterministic receipts and owned nonrecursive cleanup. WinError 1314 was observed through a focused native permission control on a limited service token, not a stock CLI denial claim. No guarantee for ordinary interactive non-admin success, other Windows images, arbitrary targets, adversarial concurrent access, forced-interruption recovery or downstream Copier security assertions. Do not automatically replace an exact legacy dependency with this different invocation contract.
+
+[Public v1.0.0 predecessor](https://github.com/mthomasrn-afk/Software-Factory/blob/main/Filesystem_Link_Readiness_v1.0.0.zip) is retained for recovery and explicitly pinned legacy callers only, not default standalone routing. Its protected execution path and qualifications are unchanged.
+
 ## Release notes — 2026-12-18
 
 The contributors integrated the Factory adapters with Copier, packaged an offline runtime and supplied dependency sources. The upstream Copier and Ansible filter Python files are unchanged. See the runtime's LICENSES.md for interpreter packaging changes. The SF-PRIV-01 public candidate has updated licensing metadata and a refreshed manifest. Earlier private-review and qualification references inside packages describe their development history. Publication grants no execution credentials or qualification status.
