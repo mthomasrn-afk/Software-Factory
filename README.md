@@ -35,6 +35,24 @@ Established scope: actual file and directory symlinks, junction, reparse/type/ta
 
 [Public v1.0.0 predecessor](https://github.com/mthomasrn-afk/Software-Factory/blob/main/Filesystem_Link_Readiness_v1.0.0.zip) is retained for recovery and explicitly pinned legacy callers only, not default standalone routing. Its protected execution path and qualifications are unchanged.
 
+## Corrected Windows tooling bindings — 2026-12-19
+
+**PASS_BOUNDED.** Use the exact source archives below together with this README, the root [GPL-3.0-only LICENSE](LICENSE), and applicable notices. The archive revisions are side by side; keep exact older pins only for historical or explicitly frozen workflows. Verify the published bytes against [SHA256SUMS](SHA256SUMS).
+
+| Role | Current public archive |
+| --- | --- |
+| Build Provenance | [Build_Provenance_Profile_v0.1.1.zip](Build_Provenance_Profile_v0.1.1.zip) |
+| uv substrate | [UV_Python_Build_Substrate_v0.1.2-r1.zip](UV_Python_Build_Substrate_v0.1.2-r1.zip) |
+| Qualified Tool Deployment (QTD) | [Qualified_Tool_Deployment_Stack_Verification_Profile_v0.1.0-r1.zip](Qualified_Tool_Deployment_Stack_Verification_Profile_v0.1.0-r1.zip) |
+| GitHub Tooling Bootstrap (GTCIA) | [GitHub_Tooling_Bootstrap_CI_Adapter_v0.1.0-r1.zip](GitHub_Tooling_Bootstrap_CI_Adapter_v0.1.0-r1.zip) |
+| Windows PyInstaller packaging | [PyInstaller_Windows_Packaging_Profile_v0.1.2-r1.zip](PyInstaller_Windows_Packaging_Profile_v0.1.2-r1.zip) |
+
+On standard GitHub-hosted Windows Server 2025, Build Provenance **0.1.1** reports the actual Entry Point **0.4.3** producer identity. Stage the exact public Entry Point/FI/PPBG/AQ set; for QTD pin the full Build Provenance archive digest in the deployment declaration, use a disposable writable tooling root, and preserve delegated archive and producer verification. This is not an authorization to activate or overwrite a production host, nor proof of reproducibility.
+
+For the native build lane, the GTCIA r1 archive includes a Windows bootstrap spec example, `examples/CI_BOOTSTRAP_SPEC.w01-p01.json`. Stage the two digest-pinned workspace archives at its declared paths or explicitly reconcile their relative paths; keep both archive and embedded manifest hashes exact. The composite verifies DBE 0.1.0 and uv substrate 0.1.2-r1. Use CPython 3.12.10 x64, local uv 0.12.23, the exact offline wheelhouse and the frozen lock. Feed the genuine `SYNC_FROZEN` result and verified environment into the r1 PyInstaller packaging profile. The witnessed scope is PyInstaller 6.22.3 ONEFILE and its native smoke result, not ONEDIR, code signing, reproducible binaries or OS-enforced network isolation.
+
+**Modification notices (2026-12-19):** Software Factory contributors corrected Build Provenance's producer version/module evidence check and the uv substrate test oracle (uv runtime is unchanged). The QTD, GTCIA and PyInstaller r1 distributions update only the affected parent binding and manifest; GTCIA also adds the bounded bootstrap example. Their runtime version strings and executable bytes are unchanged. Original archive descriptions may refer to candidate-era acceptance; this dated catalog states the current bounded disposition and does not extend untested claims. No upstream uv or PyInstaller binary is redistributed in these five archives.
+
 ## Release notes — 2026-12-18
 
 The contributors integrated the Factory adapters with Copier, packaged an offline runtime and supplied dependency sources. The upstream Copier and Ansible filter Python files are unchanged. See the runtime's LICENSES.md for interpreter packaging changes. The SF-PRIV-01 public candidate has updated licensing metadata and a refreshed manifest. Earlier private-review and qualification references inside packages describe their development history. Publication grants no execution credentials or qualification status.
