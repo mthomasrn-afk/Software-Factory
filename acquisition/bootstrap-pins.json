@@ -1,0 +1,21 @@
+{
+  "version": "2026.12.13",
+  "release": "https://github.com/mthomasrn-afk/Software-Factory/releases/tag/uae-01-a02",
+  "platforms": {
+    "linux-x64": {
+      "filename": "UAE-01-A01-R8_mise-2026.12.13_Factory_linux-x64.zip",
+      "bytes": 72899866,
+      "sha256": "83f764ef8c2e50094da1df0291abe1ff13e36c965e1087140241d7f6fa8c1b45",
+      "members": {"bin/mise": {"bytes": 204620248, "sha256": "a16571f1ffdf23a3ccac33e42854e2e64ba8955d8239e935705b50fdc7e67f7c"}}
+    },
+    "windows-x64": {
+      "filename": "UAE-01-A01-R8_mise-2026.12.13_Factory_windows-x64.zip",
+      "bytes": 81120034,
+      "sha256": "dffe0c22d0a8826b60a8355936957cb40ad33a9da243e995ae0ef92cf4efdab3",
+      "members": {
+        "bin/mise.exe": {"bytes": 217930752, "sha256": "0ae6fabbd18a3c5470ef398779644c11cd22f79d7d60009f4067d49b1f22a7df"},
+        "bin/mise-shim.exe": {"bytes": 910848, "sha256": "42552e4ffd67b79f2be5facb0e35f5f930a8d889137d0b4cbdbe0c3748c01fa1"}
+      }
+    }
+  }
+}

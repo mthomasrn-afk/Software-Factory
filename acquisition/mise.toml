@@ -1,0 +1,18 @@
+# Native HTTP acquisition only; exact immutable asset pins.
+[tools."http:factory-inspect"]
+version = "0.1.2"
+strip_components = 0
+
+[tools."http:factory-inspect".platforms.linux-x64]
+url = "https://raw.githubusercontent.com/mthomasrn-afk/Software-Factory/ab7f85b070d0d2693238033fa704a45831805703/Factory_Inspect_v0.1.2.zip"
+checksum = "sha256:b9117989c392bc23b5b05f200bc24da7dd955f334e5874f739e2470f10921059"
+size = 10531
+format = "zip"
+bin_path = "Factory_Inspect_v0.1.2"
+
+[tools."http:factory-inspect".platforms.windows-x64]
+url = "https://raw.githubusercontent.com/mthomasrn-afk/Software-Factory/ab7f85b070d0d2693238033fa704a45831805703/Factory_Inspect_v0.1.2.zip"
+checksum = "sha256:b9117989c392bc23b5b05f200bc24da7dd955f334e5874f739e2470f10921059"
+size = 10531
+format = "zip"
+bin_path = "Factory_Inspect_v0.1.2"
