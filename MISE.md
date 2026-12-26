@@ -1,4 +1,6 @@
-# Optional native pinned acquisition — mise 2026.12.13
+# Preferred native pinned acquisition — mise 2026.12.13
+
+**A04 operating rule:** Factory-controlled mise 2026.12.13 is the preferred acquisition mechanism for supported pinned external applications. Prefer Factory-hosted distributions where redistribution is cleared; otherwise use approved pinned upstream acquisition. Operational admission is restricted to pinned application acquisition, platform selection, asset identity and checksum verification, archive extraction and verified offline reuse. Task orchestration, build management, general environment management and automatic dependency upgrades are outside the accepted scope. Adopt incrementally in subsequent applicable operations; do not mandate wholesale migration or replace frozen or unsupported acquisition configurations. x64dbg remains UPSTREAM_ONLY.
 
 Factory-controlled distributions, not upstream publisher binaries. [Release, source and compliance](https://github.com/mthomasrn-afk/Software-Factory/releases/tag/uae-01-a02). Exact runtime, source and compliance obligations remain as accepted in UAE-01 A02. Native Windows x64 and Linux x86-64 acquisition only. An acquisition profile is not authorization to execute or redistribute its target. No automatic migration of existing tooling. No Docker, Bash, WSL or additional package manager required on Windows.
 
