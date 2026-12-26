@@ -323,3 +323,7 @@ IV)  It is not allowed to remove this license from the distribution of the Vim
      with, at your option.
 
 ```
+
+## Docker execution substrate (2026-12-25)
+
+Docker and all distributed upstream components retain their original individual license terms and notices; the Factory root license covers original Factory documentation and tooling only. [Canonical release](https://github.com/mthomasrn-afk/Software-Factory/releases/tag/sf-docker-01-l05) provides exact two runtime and seven corresponding-source packages, with original notice indices, source associations, signed package identity evidence, and applicable modifications. The [release asset register](https://github.com/mthomasrn-afk/Software-Factory/releases/download/sf-docker-01-l05/release-assets.json) binds each independently downloadable runtime to its required sources by name, size and SHA-256. Preserve the original legal texts, notices, attribution, applicable corresponding source and modified-source provenance; make the source companions jointly available with the binaries. Original upstream signatures only authenticate the original signed objects; exact derived distributions are identified by the release SHA-256 register. No proprietary Windows image or superseded/unreviewed recovery archive is distributed. See [DOCKER.md](DOCKER.md).
