@@ -1,0 +1,307 @@
+{
+  "version": "1.0.0-a12-candidate",
+  "release": "https://github.com/mthomasrn-afk/Software-Factory/releases/tag/dsg-01-v1.0.0",
+  "frozen_inventory_sha256": "7c7944ce1f53e448a3f361e485acce835ab4bab0df6c0d4037d650af31c47564",
+  "operation_profiles": {
+    "linux-x64": {
+      "python_runtime": "DSG-01_A09_CPython-Linux-x64-3.12.3-Ubuntu24.04-r1.zip",
+      "sqlc_asset": "DSG-01_A07_sqlc-NOPG-linux-x64.zip",
+      "go_asset": "DSG-01_A10-R3_Go-1.26.12-linux-x64.zip",
+      "operations": {
+        "datatype": {
+          "acquisition_group": "Linux Python five-product",
+          "runtime_build_assets": [
+            "DSG-01_A09_CPython-Linux-x64-3.12.3-Ubuntu24.04-r1.zip",
+            "DSG-01_A05_A01-Wheelhouse-linux-x64.zip"
+          ],
+          "source_notice_assets": [
+            "DSG-01_A06_LibCST-Correspondence.zip",
+            "DSG-01_A10-R3_CPython-Linux-x64-3.12.3-Correspondence.zip",
+            "DSG-01_A10-R4_A01-Python-Correspondence.zip",
+            "DSG-01_A10-R4_OpenAPI-Correspondence.zip"
+          ],
+          "availability": "CANDIDATE_EXECUTION"
+        },
+        "cog": {
+          "acquisition_group": "Linux Python five-product",
+          "runtime_build_assets": [
+            "DSG-01_A09_CPython-Linux-x64-3.12.3-Ubuntu24.04-r1.zip",
+            "DSG-01_A05_Cog-3.6.1-MIT.zip"
+          ],
+          "source_notice_assets": [
+            "DSG-01_A06_LibCST-Correspondence.zip",
+            "DSG-01_A10-R3_CPython-Linux-x64-3.12.3-Correspondence.zip",
+            "DSG-01_A10-R4_A01-Python-Correspondence.zip",
+            "DSG-01_A10-R4_OpenAPI-Correspondence.zip"
+          ],
+          "availability": "CANDIDATE_EXECUTION"
+        },
+        "libcst": {
+          "acquisition_group": "Linux Python five-product",
+          "runtime_build_assets": [
+            "DSG-01_A09_CPython-Linux-x64-3.12.3-Ubuntu24.04-r1.zip",
+            "DSG-01_A06_B01-Wheelhouse-linux-x64.zip"
+          ],
+          "source_notice_assets": [
+            "DSG-01_A06_LibCST-Correspondence.zip",
+            "DSG-01_A10-R3_CPython-Linux-x64-3.12.3-Correspondence.zip",
+            "DSG-01_A10-R4_A01-Python-Correspondence.zip",
+            "DSG-01_A10-R4_OpenAPI-Correspondence.zip"
+          ],
+          "availability": "CANDIDATE_EXECUTION"
+        },
+        "lark": {
+          "acquisition_group": "Linux Python five-product",
+          "runtime_build_assets": [
+            "DSG-01_A09_CPython-Linux-x64-3.12.3-Ubuntu24.04-r1.zip",
+            "DSG-01_A05_Lark-1.3.1-MIT-Core.zip"
+          ],
+          "source_notice_assets": [
+            "DSG-01_A06_LibCST-Correspondence.zip",
+            "DSG-01_A10-R3_CPython-Linux-x64-3.12.3-Correspondence.zip",
+            "DSG-01_A10-R4_A01-Python-Correspondence.zip",
+            "DSG-01_A10-R4_OpenAPI-Correspondence.zip"
+          ],
+          "availability": "AVAILABLE_NOT_EXERCISED"
+        },
+        "openapi": {
+          "acquisition_group": "Linux Python five-product",
+          "runtime_build_assets": [
+            "DSG-01_A09_CPython-Linux-x64-3.12.3-Ubuntu24.04-r1.zip",
+            "DSG-01_A06_D02-Wheelhouse-linux-x64.zip"
+          ],
+          "source_notice_assets": [
+            "DSG-01_A06_LibCST-Correspondence.zip",
+            "DSG-01_A10-R3_CPython-Linux-x64-3.12.3-Correspondence.zip",
+            "DSG-01_A10-R4_A01-Python-Correspondence.zip",
+            "DSG-01_A10-R4_OpenAPI-Correspondence.zip"
+          ],
+          "availability": "AVAILABLE_NOT_EXERCISED"
+        },
+        "schemagen": {
+          "acquisition_group": "Linux Schemagen Go output",
+          "runtime_build_assets": [
+            "DSG-01_A05_Schemagen-0.0.8-linux-x64.zip",
+            "DSG-01_A10-R3_Go-1.26.12-linux-x64.zip"
+          ],
+          "source_notice_assets": [
+            "DSG-01_A10-R3_Go-1.26.12-Source.zip"
+          ],
+          "availability": "AVAILABLE_NOT_EXERCISED"
+        },
+        "sqlc": {
+          "acquisition_group": "Linux sqlc SQLite Go",
+          "runtime_build_assets": [
+            "DSG-01_A07_sqlc-NOPG-linux-x64.zip",
+            "DSG-01_A10-R3_Go-1.26.12-linux-x64.zip"
+          ],
+          "source_notice_assets": [
+            "DSG-01_A07_sqlc-NOPG-Correspondence.zip",
+            "DSG-01_A10-R3_Go-1.26.12-Source.zip"
+          ],
+          "availability": "CANDIDATE_EXECUTION"
+        }
+      },
+      "host_prerequisite": "Ubuntu 24.04 x86_64; glibc/loader; POSIX shell/coreutils; GNU CP312"
+    },
+    "windows-x64": {
+      "python_runtime": "DSG-01_A10-R2_Windows-x64_GNU-UCRT_CPython-3.14.11.zip",
+      "sqlc_asset": "DSG-01_A07_sqlc-NOPG-windows-x64.zip",
+      "go_asset": "DSG-01_A10-R3_Go-1.26.12-windows-x64.zip",
+      "operations": {
+        "datatype": {
+          "acquisition_group": "Windows GNU Python five-product",
+          "runtime_build_assets": [
+            "DSG-01_A10-R2_Windows-x64_GNU-UCRT_CPython-3.14.11.zip",
+            "DSG-01_A09-R1_LibCST-1.10.0_Windows-x64_GNU-and-Offline-Installer.zip",
+            "DSG-01_A09-R1_Windows-GNU-Extension-Dependencies-and-Source.zip",
+            "DSG-01_A05_A01-Wheelhouse-linux-x64.zip",
+            "DSG-01_A06_D02-Wheelhouse-linux-x64.zip",
+            "DSG-01_A06_D02-Wheelhouse-windows-x64.zip",
+            "DSG-01_A05_Cog-3.6.1-MIT.zip",
+            "DSG-01_A05_Lark-1.3.1-MIT-Core.zip"
+          ],
+          "source_notice_assets": [
+            "DSG-01_A06_LibCST-Correspondence.zip",
+            "DSG-01_A10-R4_A01-Python-Correspondence.zip",
+            "DSG-01_A10-R4_OpenAPI-Correspondence.zip",
+            "DSG-01_A10-R5_Windows-x64_GNU-UCRT_Source_Companion.zip"
+          ],
+          "availability": "CANDIDATE_EXECUTION"
+        },
+        "cog": {
+          "acquisition_group": "Windows GNU Python five-product",
+          "runtime_build_assets": [
+            "DSG-01_A10-R2_Windows-x64_GNU-UCRT_CPython-3.14.11.zip",
+            "DSG-01_A09-R1_LibCST-1.10.0_Windows-x64_GNU-and-Offline-Installer.zip",
+            "DSG-01_A09-R1_Windows-GNU-Extension-Dependencies-and-Source.zip",
+            "DSG-01_A05_A01-Wheelhouse-linux-x64.zip",
+            "DSG-01_A06_D02-Wheelhouse-linux-x64.zip",
+            "DSG-01_A06_D02-Wheelhouse-windows-x64.zip",
+            "DSG-01_A05_Cog-3.6.1-MIT.zip",
+            "DSG-01_A05_Lark-1.3.1-MIT-Core.zip"
+          ],
+          "source_notice_assets": [
+            "DSG-01_A06_LibCST-Correspondence.zip",
+            "DSG-01_A10-R4_A01-Python-Correspondence.zip",
+            "DSG-01_A10-R4_OpenAPI-Correspondence.zip",
+            "DSG-01_A10-R5_Windows-x64_GNU-UCRT_Source_Companion.zip"
+          ],
+          "availability": "CANDIDATE_EXECUTION"
+        },
+        "libcst": {
+          "acquisition_group": "Windows GNU Python five-product",
+          "runtime_build_assets": [
+            "DSG-01_A10-R2_Windows-x64_GNU-UCRT_CPython-3.14.11.zip",
+            "DSG-01_A09-R1_LibCST-1.10.0_Windows-x64_GNU-and-Offline-Installer.zip",
+            "DSG-01_A09-R1_Windows-GNU-Extension-Dependencies-and-Source.zip",
+            "DSG-01_A05_A01-Wheelhouse-linux-x64.zip",
+            "DSG-01_A06_D02-Wheelhouse-linux-x64.zip",
+            "DSG-01_A06_D02-Wheelhouse-windows-x64.zip",
+            "DSG-01_A05_Cog-3.6.1-MIT.zip",
+            "DSG-01_A05_Lark-1.3.1-MIT-Core.zip"
+          ],
+          "source_notice_assets": [
+            "DSG-01_A06_LibCST-Correspondence.zip",
+            "DSG-01_A10-R4_A01-Python-Correspondence.zip",
+            "DSG-01_A10-R4_OpenAPI-Correspondence.zip",
+            "DSG-01_A10-R5_Windows-x64_GNU-UCRT_Source_Companion.zip"
+          ],
+          "availability": "CANDIDATE_EXECUTION"
+        },
+        "lark": {
+          "acquisition_group": "Windows GNU Python five-product",
+          "runtime_build_assets": [
+            "DSG-01_A10-R2_Windows-x64_GNU-UCRT_CPython-3.14.11.zip",
+            "DSG-01_A09-R1_LibCST-1.10.0_Windows-x64_GNU-and-Offline-Installer.zip",
+            "DSG-01_A09-R1_Windows-GNU-Extension-Dependencies-and-Source.zip",
+            "DSG-01_A05_A01-Wheelhouse-linux-x64.zip",
+            "DSG-01_A06_D02-Wheelhouse-linux-x64.zip",
+            "DSG-01_A06_D02-Wheelhouse-windows-x64.zip",
+            "DSG-01_A05_Cog-3.6.1-MIT.zip",
+            "DSG-01_A05_Lark-1.3.1-MIT-Core.zip"
+          ],
+          "source_notice_assets": [
+            "DSG-01_A06_LibCST-Correspondence.zip",
+            "DSG-01_A10-R4_A01-Python-Correspondence.zip",
+            "DSG-01_A10-R4_OpenAPI-Correspondence.zip",
+            "DSG-01_A10-R5_Windows-x64_GNU-UCRT_Source_Companion.zip"
+          ],
+          "availability": "AVAILABLE_NOT_EXERCISED"
+        },
+        "openapi": {
+          "acquisition_group": "Windows GNU Python five-product",
+          "runtime_build_assets": [
+            "DSG-01_A10-R2_Windows-x64_GNU-UCRT_CPython-3.14.11.zip",
+            "DSG-01_A09-R1_LibCST-1.10.0_Windows-x64_GNU-and-Offline-Installer.zip",
+            "DSG-01_A09-R1_Windows-GNU-Extension-Dependencies-and-Source.zip",
+            "DSG-01_A05_A01-Wheelhouse-linux-x64.zip",
+            "DSG-01_A06_D02-Wheelhouse-linux-x64.zip",
+            "DSG-01_A06_D02-Wheelhouse-windows-x64.zip",
+            "DSG-01_A05_Cog-3.6.1-MIT.zip",
+            "DSG-01_A05_Lark-1.3.1-MIT-Core.zip"
+          ],
+          "source_notice_assets": [
+            "DSG-01_A06_LibCST-Correspondence.zip",
+            "DSG-01_A10-R4_A01-Python-Correspondence.zip",
+            "DSG-01_A10-R4_OpenAPI-Correspondence.zip",
+            "DSG-01_A10-R5_Windows-x64_GNU-UCRT_Source_Companion.zip"
+          ],
+          "availability": "AVAILABLE_NOT_EXERCISED"
+        },
+        "schemagen": {
+          "acquisition_group": "Windows Schemagen Go output",
+          "runtime_build_assets": [
+            "DSG-01_A05_Schemagen-0.0.8-windows-x64.zip",
+            "DSG-01_A10-R3_Go-1.26.12-windows-x64.zip"
+          ],
+          "source_notice_assets": [
+            "DSG-01_A10-R3_Go-1.26.12-Source.zip"
+          ],
+          "availability": "AVAILABLE_NOT_EXERCISED"
+        },
+        "sqlc": {
+          "acquisition_group": "Windows sqlc SQLite Go",
+          "runtime_build_assets": [
+            "DSG-01_A07_sqlc-NOPG-windows-x64.zip",
+            "DSG-01_A10-R3_Go-1.26.12-windows-x64.zip"
+          ],
+          "source_notice_assets": [
+            "DSG-01_A07_sqlc-NOPG-Correspondence.zip",
+            "DSG-01_A10-R3_Go-1.26.12-Source.zip"
+          ],
+          "availability": "CANDIDATE_EXECUTION"
+        }
+      },
+      "host_prerequisite": "Windows Server 2022 x64, Zstandard-capable native tar; GNU CP314"
+    }
+  },
+  "representative_operations": [
+    "datatype",
+    "cog",
+    "libcst",
+    "sqlc"
+  ],
+  "capabilities": {
+    "datatype": {
+      "product": "datamodel-code-generator 0.115.0",
+      "input": "local JSON Schema",
+      "operation": "--input-file-type jsonschema --output-model-type dataclasses.dataclass --disable-timestamp",
+      "output": "typed Python dataclass module",
+      "guard": "schema local; pinned native CPython ABI; no online resolver"
+    },
+    "cog": {
+      "product": "Cog 3.6.1",
+      "input": "trusted local template and data",
+      "operation": "Cog -d -o output template",
+      "output": "Python source",
+      "guard": "trusted code template only; not untrusted arbitrary code"
+    },
+    "libcst": {
+      "product": "LibCST 1.10.0",
+      "input": "Python source and reviewed transformation",
+      "operation": "parse_module / CSTTransformer / code",
+      "output": "transformed Python with formatting preserved",
+      "guard": "native ABI exact; no unsupported syntax recovery"
+    },
+    "sqlc": {
+      "product": "sqlc 1.31.1-dsg-nopg.1",
+      "input": "SQLite schema, named SQL query, local sqlc.yaml",
+      "operation": "sqlc generate; Go 1.26.12 compile/test",
+      "output": "Go database/sql interface",
+      "guard": "SQLite only; PostgreSQL refused; no MySQL/ClickHouse qualification"
+    },
+    "schemagen": {
+      "product": "Schemagen 0.0.8",
+      "input": "local JSON schema",
+      "operation": "generate --out-go --go-package --disable-timestamp",
+      "output": "Go model",
+      "guard": "available, not exercised"
+    },
+    "lark": {
+      "product": "Lark 1.3.1 MIT core",
+      "input": "local grammar/text",
+      "operation": "Lark.parse",
+      "output": "parse tree",
+      "guard": "available, not exercised"
+    },
+    "openapi": {
+      "product": "openapi-python-client 0.30.0",
+      "input": "local OpenAPI document",
+      "operation": "generate --path --meta none --config --output-path",
+      "output": "Python client",
+      "guard": "available, not exercised; exact Ruff seed; stock CP312 Windows group distinct"
+    }
+  },
+  "unsupported_platform": "REFUSE before acquisition",
+  "failure_dispositions": [
+    "UNSUPPORTED_PLATFORM",
+    "MISSING_PINNED_ASSET",
+    "IDENTITY_MISMATCH",
+    "STAGING_FAILURE",
+    "BUILD_FAILED",
+    "VALIDATION_FAILED"
+  ],
+  "compliance_asset": "DSG-01_Release-Compliance_v1.0.0.zip",
+  "third_party_notice_and_source_policy": "Published source companions are a separate recipient/reconstruction plan, not automated runtime downloads. No dissemination of generated output licensed here."
+}

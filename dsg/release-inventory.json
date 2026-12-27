@@ -1,0 +1,568 @@
+{
+  "assets": [
+    {
+      "bytes": 37179757,
+      "filename": "DSG-01_A10-R4_A01-Python-Correspondence.zip",
+      "sha256": "2c5168c23cc47c7c890e28d2ed5b571fc7439a3d03207015e824df983d601a65"
+    },
+    {
+      "bytes": 7838101,
+      "filename": "DSG-01_A05_A01-Wheelhouse-linux-x64.zip",
+      "sha256": "380773ed5414ecfc09bf02a4dfe764b0d915e1f1e302020e9fcc30bb5e5fd32d"
+    },
+    {
+      "bytes": 155926,
+      "filename": "DSG-01_A05_Cog-3.6.1-MIT.zip",
+      "sha256": "28a574dc970371137d7177e9e1fb0926309046c1c08c4bf80a5a5f52e14742a6"
+    },
+    {
+      "bytes": 34456976,
+      "filename": "DSG-01_A10-R3_Go-1.26.12-Source.zip",
+      "sha256": "65b8f666969ab8cc6fb2032fe3559be1fea66105725decf88798382e758b6673"
+    },
+    {
+      "bytes": 66809581,
+      "filename": "DSG-01_A10-R3_Go-1.26.12-linux-x64.zip",
+      "sha256": "7de569f093e1d1b4cf51e29c4875339afc47e81f170a6f18419a27dd7edaccf0"
+    },
+    {
+      "bytes": 74439924,
+      "filename": "DSG-01_A10-R3_Go-1.26.12-windows-x64.zip",
+      "sha256": "fb238879f6d25d0cfb702ca48b6d6f80c092ff0664ed0f381b7316c0ce329747"
+    },
+    {
+      "bytes": 355794,
+      "filename": "DSG-01_A05_Lark-1.3.1-MIT-Core.zip",
+      "sha256": "0047522ac71c944c156b73b6ddf4c5cda49d6c0097ebddd434f7aceafb917b05"
+    },
+    {
+      "bytes": 17104339,
+      "filename": "DSG-01_A05_Schemagen-0.0.8-linux-x64.zip",
+      "sha256": "a72305e732a07c31a23f7696a7e4b0dc136d20e8a0a54a2179c557b3c93f83e5"
+    },
+    {
+      "bytes": 17493941,
+      "filename": "DSG-01_A05_Schemagen-0.0.8-windows-x64.zip",
+      "sha256": "a7cc7dffa4f344309a414b103a62e087c2f9dae544d27fefaeaf178abcfb01f9"
+    },
+    {
+      "bytes": 3201212,
+      "filename": "DSG-01_A06_B01-Wheelhouse-linux-x64.zip",
+      "sha256": "1ce89564e1c175342787e95e8974f5141d0a3bcf9db41768b83376793a594b83"
+    },
+    {
+      "bytes": 16740618,
+      "filename": "DSG-01_A06_D02-Wheelhouse-linux-x64.zip",
+      "sha256": "5668d183a3ba7418516ab9c56bc4ff0737da1a0b4f5959e7f7e46951d6d2fbc6"
+    },
+    {
+      "bytes": 16555434,
+      "filename": "DSG-01_A06_D02-Wheelhouse-windows-x64.zip",
+      "sha256": "2cd452478a6e0efa02420e1d5aca109fd241a572cae3fc6c51c4bcfcc8935efb"
+    },
+    {
+      "bytes": 22214952,
+      "filename": "DSG-01_A06_LibCST-Correspondence.zip",
+      "sha256": "45523f8c3b9eeaf52d38928a53576e637ac592f8e1bae3488c47cbdfb7432721"
+    },
+    {
+      "bytes": 52938870,
+      "filename": "DSG-01_A10-R4_OpenAPI-Correspondence.zip",
+      "sha256": "cc14bd7c8c3127d9981e2d843aa45bcbdcb419f7c6c7569c95c5bec23376baa2"
+    },
+    {
+      "bytes": 49632366,
+      "filename": "DSG-01_A07_sqlc-NOPG-Correspondence.zip",
+      "sha256": "a6c0a26d54cb13a7bd2c06eaa1bfb457fd3a33050e805399a1e1079dba526d8e"
+    },
+    {
+      "bytes": 26295480,
+      "filename": "DSG-01_A07_sqlc-NOPG-linux-x64.zip",
+      "sha256": "81c8c37120c002ab078f0e7433c639177270dfaf8a8964e0851ad4e9b9491afa"
+    },
+    {
+      "bytes": 26609100,
+      "filename": "DSG-01_A07_sqlc-NOPG-windows-x64.zip",
+      "sha256": "9ffb93e37727e9b26ba42446b86a59a650b0b9f09333a9d33b7e5c0848c06e1a"
+    },
+    {
+      "bytes": 264911226,
+      "filename": "DSG-01_A08_SQLite-WASM-Minimal-Tool-Sources.zip",
+      "sha256": "64fdae21b27d6844de15de4169d6dec52e6021eb85f424177d75aeb8167c5d6b"
+    },
+    {
+      "bytes": 55698052,
+      "filename": "DSG-01_A08_SQLite-WASM-Minimal-Tools-linux-x64.zip",
+      "sha256": "60dc0cacec001b3038d9cb7e88f0d04ee21ca7407c658233f5b503d7e11b5a45"
+    },
+    {
+      "bytes": 3233543,
+      "filename": "DSG-01_A09-R1_LibCST-1.10.0_Windows-x64_GNU-and-Offline-Installer.zip",
+      "sha256": "75620e697e2f90dced67dd5abb115245fe06833fa56221c7b4e3a51545878316"
+    },
+    {
+      "bytes": 15815614,
+      "filename": "DSG-01_A09-R1_Windows-GNU-Extension-Dependencies-and-Source.zip",
+      "sha256": "bf39d0ea846167c028fa3f3fd740609684286cbc0fc49d778b8430131fa301ac"
+    },
+    {
+      "bytes": 172544258,
+      "filename": "DSG-01_A10-R2_Windows-x64_GNU-UCRT_CPython-3.14.11.zip",
+      "sha256": "e6ad3cdc0d8997490ab4bc929740f0247357f2b01bf054bcc3e5ef3f3539347c"
+    },
+    {
+      "bytes": 370828238,
+      "filename": "DSG-01_A10-R5_Windows-x64_GNU-UCRT_Source_Companion.zip",
+      "sha256": "c37024659b653614c7f6189c5d2c193d3f3848a420ee8a2123c87e4baad6a9a5"
+    },
+    {
+      "bytes": 246141012,
+      "filename": "DSG-01_A10-R3_CPython-Linux-x64-3.12.3-Correspondence.zip",
+      "sha256": "ec9bdd764ec46eec08f8401dba164dc3df5c550515071df1187e204d66897ada"
+    },
+    {
+      "bytes": 13338624,
+      "filename": "DSG-01_A09_CPython-Linux-x64-3.12.3-Ubuntu24.04-r1.zip",
+      "sha256": "c906cda32a2181ef49b7435bf2ff5981cbd98d69342cb91a70e00fdd3d3b2486"
+    },
+    {
+      "bytes": 1925446,
+      "filename": "DSG-01_Release-Compliance_v1.0.0.zip",
+      "sha256": "91da9a0daacd5bdedfad839c7febcb2d3af81126c5ccdc88c48fcf8093c0577c"
+    }
+  ],
+  "disposition": "READY_FOR_INDEPENDENT_BOUNDED_REVIEW",
+  "excluded": {
+    "DSG-01_A05_A01-Wheelhouse-windows-x64.zip": "Owner-approved exclusion; not in GNU/UCRT64 seed.",
+    "DSG-01_A06_B01-Wheelhouse-windows-x64.zip": "Owner-approved exclusion; not in GNU/UCRT64 seed.",
+    "DSG-01_A06_Rust-1.100.1-Windows-Build-Inputs.zip": "Conditionally authorized; the two retained pointers refer only to the superseded stock MSVC lane, not Linux or GNU/UCRT64."
+  },
+  "no_self_reference": "External manifest pins compliance successor; inner inventory intentionally excludes itself.",
+  "non_companion_count": 25,
+  "predecessor_companion": {
+    "bytes": 2627502,
+    "filename": "DSG-01_A10-R5_Consolidated_Redistribution_Compliance.zip",
+    "sha256": "961c81c40b363dc352386060e4249531df35b16b15fafb2e2a035514b46bffda"
+  },
+  "predecessor_inventory_sha256": "ef53a54e388c7a09abf5916e83a36ffe09565840042dc239b6705b3b81a450fc",
+  "proposed_tag": "dsg-01-v1.0.0",
+  "publication_authorized": false,
+  "release_dependency_groups": [
+    {
+      "asset_ids": [
+        1,
+        2,
+        3,
+        7,
+        10,
+        11,
+        13,
+        14,
+        24,
+        25
+      ],
+      "assets": [
+        {
+          "bytes": 37179757,
+          "filename": "DSG-01_A10-R4_A01-Python-Correspondence.zip",
+          "sha256": "2c5168c23cc47c7c890e28d2ed5b571fc7439a3d03207015e824df983d601a65"
+        },
+        {
+          "bytes": 7838101,
+          "filename": "DSG-01_A05_A01-Wheelhouse-linux-x64.zip",
+          "sha256": "380773ed5414ecfc09bf02a4dfe764b0d915e1f1e302020e9fcc30bb5e5fd32d"
+        },
+        {
+          "bytes": 155926,
+          "filename": "DSG-01_A05_Cog-3.6.1-MIT.zip",
+          "sha256": "28a574dc970371137d7177e9e1fb0926309046c1c08c4bf80a5a5f52e14742a6"
+        },
+        {
+          "bytes": 355794,
+          "filename": "DSG-01_A05_Lark-1.3.1-MIT-Core.zip",
+          "sha256": "0047522ac71c944c156b73b6ddf4c5cda49d6c0097ebddd434f7aceafb917b05"
+        },
+        {
+          "bytes": 3201212,
+          "filename": "DSG-01_A06_B01-Wheelhouse-linux-x64.zip",
+          "sha256": "1ce89564e1c175342787e95e8974f5141d0a3bcf9db41768b83376793a594b83"
+        },
+        {
+          "bytes": 16740618,
+          "filename": "DSG-01_A06_D02-Wheelhouse-linux-x64.zip",
+          "sha256": "5668d183a3ba7418516ab9c56bc4ff0737da1a0b4f5959e7f7e46951d6d2fbc6"
+        },
+        {
+          "bytes": 22214952,
+          "filename": "DSG-01_A06_LibCST-Correspondence.zip",
+          "sha256": "45523f8c3b9eeaf52d38928a53576e637ac592f8e1bae3488c47cbdfb7432721"
+        },
+        {
+          "bytes": 52938870,
+          "filename": "DSG-01_A10-R4_OpenAPI-Correspondence.zip",
+          "sha256": "cc14bd7c8c3127d9981e2d843aa45bcbdcb419f7c6c7569c95c5bec23376baa2"
+        },
+        {
+          "bytes": 246141012,
+          "filename": "DSG-01_A10-R3_CPython-Linux-x64-3.12.3-Correspondence.zip",
+          "sha256": "ec9bdd764ec46eec08f8401dba164dc3df5c550515071df1187e204d66897ada"
+        },
+        {
+          "bytes": 13338624,
+          "filename": "DSG-01_A09_CPython-Linux-x64-3.12.3-Ubuntu24.04-r1.zip",
+          "sha256": "c906cda32a2181ef49b7435bf2ff5981cbd98d69342cb91a70e00fdd3d3b2486"
+        }
+      ],
+      "compliance": {
+        "bytes": 1925446,
+        "filename": "DSG-01_Release-Compliance_v1.0.0.zip",
+        "sha256": "91da9a0daacd5bdedfad839c7febcb2d3af81126c5ccdc88c48fcf8093c0577c"
+      },
+      "name": "Linux Python five-product",
+      "non_companion_bytes": 400104866,
+      "scope": "Ubuntu 24.04 AMD64 CP312; compatible package set; acquire exact source companions",
+      "total_bytes": 402030312
+    },
+    {
+      "asset_ids": [
+        1,
+        2,
+        3,
+        7,
+        11,
+        12,
+        13,
+        14,
+        20,
+        21,
+        22,
+        23
+      ],
+      "assets": [
+        {
+          "bytes": 37179757,
+          "filename": "DSG-01_A10-R4_A01-Python-Correspondence.zip",
+          "sha256": "2c5168c23cc47c7c890e28d2ed5b571fc7439a3d03207015e824df983d601a65"
+        },
+        {
+          "bytes": 7838101,
+          "filename": "DSG-01_A05_A01-Wheelhouse-linux-x64.zip",
+          "sha256": "380773ed5414ecfc09bf02a4dfe764b0d915e1f1e302020e9fcc30bb5e5fd32d"
+        },
+        {
+          "bytes": 155926,
+          "filename": "DSG-01_A05_Cog-3.6.1-MIT.zip",
+          "sha256": "28a574dc970371137d7177e9e1fb0926309046c1c08c4bf80a5a5f52e14742a6"
+        },
+        {
+          "bytes": 355794,
+          "filename": "DSG-01_A05_Lark-1.3.1-MIT-Core.zip",
+          "sha256": "0047522ac71c944c156b73b6ddf4c5cda49d6c0097ebddd434f7aceafb917b05"
+        },
+        {
+          "bytes": 16740618,
+          "filename": "DSG-01_A06_D02-Wheelhouse-linux-x64.zip",
+          "sha256": "5668d183a3ba7418516ab9c56bc4ff0737da1a0b4f5959e7f7e46951d6d2fbc6"
+        },
+        {
+          "bytes": 16555434,
+          "filename": "DSG-01_A06_D02-Wheelhouse-windows-x64.zip",
+          "sha256": "2cd452478a6e0efa02420e1d5aca109fd241a572cae3fc6c51c4bcfcc8935efb"
+        },
+        {
+          "bytes": 22214952,
+          "filename": "DSG-01_A06_LibCST-Correspondence.zip",
+          "sha256": "45523f8c3b9eeaf52d38928a53576e637ac592f8e1bae3488c47cbdfb7432721"
+        },
+        {
+          "bytes": 52938870,
+          "filename": "DSG-01_A10-R4_OpenAPI-Correspondence.zip",
+          "sha256": "cc14bd7c8c3127d9981e2d843aa45bcbdcb419f7c6c7569c95c5bec23376baa2"
+        },
+        {
+          "bytes": 3233543,
+          "filename": "DSG-01_A09-R1_LibCST-1.10.0_Windows-x64_GNU-and-Offline-Installer.zip",
+          "sha256": "75620e697e2f90dced67dd5abb115245fe06833fa56221c7b4e3a51545878316"
+        },
+        {
+          "bytes": 15815614,
+          "filename": "DSG-01_A09-R1_Windows-GNU-Extension-Dependencies-and-Source.zip",
+          "sha256": "bf39d0ea846167c028fa3f3fd740609684286cbc0fc49d778b8430131fa301ac"
+        },
+        {
+          "bytes": 172544258,
+          "filename": "DSG-01_A10-R2_Windows-x64_GNU-UCRT_CPython-3.14.11.zip",
+          "sha256": "e6ad3cdc0d8997490ab4bc929740f0247357f2b01bf054bcc3e5ef3f3539347c"
+        },
+        {
+          "bytes": 370828238,
+          "filename": "DSG-01_A10-R5_Windows-x64_GNU-UCRT_Source_Companion.zip",
+          "sha256": "c37024659b653614c7f6189c5d2c193d3f3848a420ee8a2123c87e4baad6a9a5"
+        }
+      ],
+      "compliance": {
+        "bytes": 1925446,
+        "filename": "DSG-01_Release-Compliance_v1.0.0.zip",
+        "sha256": "91da9a0daacd5bdedfad839c7febcb2d3af81126c5ccdc88c48fcf8093c0577c"
+      },
+      "name": "Windows GNU Python five-product",
+      "non_companion_bytes": 716401105,
+      "scope": "Windows AMD64 CP314 GNU; exact Ruff from Windows wheelhouse, compatible pure Python seed only; no CP312 native wheel substitution",
+      "total_bytes": 718326551
+    },
+    {
+      "asset_ids": [
+        4,
+        5,
+        8
+      ],
+      "assets": [
+        {
+          "bytes": 34456976,
+          "filename": "DSG-01_A10-R3_Go-1.26.12-Source.zip",
+          "sha256": "65b8f666969ab8cc6fb2032fe3559be1fea66105725decf88798382e758b6673"
+        },
+        {
+          "bytes": 66809581,
+          "filename": "DSG-01_A10-R3_Go-1.26.12-linux-x64.zip",
+          "sha256": "7de569f093e1d1b4cf51e29c4875339afc47e81f170a6f18419a27dd7edaccf0"
+        },
+        {
+          "bytes": 17104339,
+          "filename": "DSG-01_A05_Schemagen-0.0.8-linux-x64.zip",
+          "sha256": "a72305e732a07c31a23f7696a7e4b0dc136d20e8a0a54a2179c557b3c93f83e5"
+        }
+      ],
+      "compliance": {
+        "bytes": 1925446,
+        "filename": "DSG-01_Release-Compliance_v1.0.0.zip",
+        "sha256": "91da9a0daacd5bdedfad839c7febcb2d3af81126c5ccdc88c48fcf8093c0577c"
+      },
+      "name": "Linux Schemagen Go output",
+      "non_companion_bytes": 118370896,
+      "scope": "Native compiler used for generated consumer/build",
+      "total_bytes": 120296342
+    },
+    {
+      "asset_ids": [
+        4,
+        6,
+        9
+      ],
+      "assets": [
+        {
+          "bytes": 34456976,
+          "filename": "DSG-01_A10-R3_Go-1.26.12-Source.zip",
+          "sha256": "65b8f666969ab8cc6fb2032fe3559be1fea66105725decf88798382e758b6673"
+        },
+        {
+          "bytes": 74439924,
+          "filename": "DSG-01_A10-R3_Go-1.26.12-windows-x64.zip",
+          "sha256": "fb238879f6d25d0cfb702ca48b6d6f80c092ff0664ed0f381b7316c0ce329747"
+        },
+        {
+          "bytes": 17493941,
+          "filename": "DSG-01_A05_Schemagen-0.0.8-windows-x64.zip",
+          "sha256": "a7cc7dffa4f344309a414b103a62e087c2f9dae544d27fefaeaf178abcfb01f9"
+        }
+      ],
+      "compliance": {
+        "bytes": 1925446,
+        "filename": "DSG-01_Release-Compliance_v1.0.0.zip",
+        "sha256": "91da9a0daacd5bdedfad839c7febcb2d3af81126c5ccdc88c48fcf8093c0577c"
+      },
+      "name": "Windows Schemagen Go output",
+      "non_companion_bytes": 126390841,
+      "scope": "Native compiler used for generated consumer/build",
+      "total_bytes": 128316287
+    },
+    {
+      "asset_ids": [
+        4,
+        5,
+        15,
+        16
+      ],
+      "assets": [
+        {
+          "bytes": 34456976,
+          "filename": "DSG-01_A10-R3_Go-1.26.12-Source.zip",
+          "sha256": "65b8f666969ab8cc6fb2032fe3559be1fea66105725decf88798382e758b6673"
+        },
+        {
+          "bytes": 66809581,
+          "filename": "DSG-01_A10-R3_Go-1.26.12-linux-x64.zip",
+          "sha256": "7de569f093e1d1b4cf51e29c4875339afc47e81f170a6f18419a27dd7edaccf0"
+        },
+        {
+          "bytes": 49632366,
+          "filename": "DSG-01_A07_sqlc-NOPG-Correspondence.zip",
+          "sha256": "a6c0a26d54cb13a7bd2c06eaa1bfb457fd3a33050e805399a1e1079dba526d8e"
+        },
+        {
+          "bytes": 26295480,
+          "filename": "DSG-01_A07_sqlc-NOPG-linux-x64.zip",
+          "sha256": "81c8c37120c002ab078f0e7433c639177270dfaf8a8964e0851ad4e9b9491afa"
+        }
+      ],
+      "compliance": {
+        "bytes": 1925446,
+        "filename": "DSG-01_Release-Compliance_v1.0.0.zip",
+        "sha256": "91da9a0daacd5bdedfad839c7febcb2d3af81126c5ccdc88c48fcf8093c0577c"
+      },
+      "name": "Linux sqlc SQLite Go",
+      "non_companion_bytes": 177194403,
+      "scope": "Native generator + consumer compiler; no WASM reconstruction normally",
+      "total_bytes": 179119849
+    },
+    {
+      "asset_ids": [
+        4,
+        6,
+        15,
+        17
+      ],
+      "assets": [
+        {
+          "bytes": 34456976,
+          "filename": "DSG-01_A10-R3_Go-1.26.12-Source.zip",
+          "sha256": "65b8f666969ab8cc6fb2032fe3559be1fea66105725decf88798382e758b6673"
+        },
+        {
+          "bytes": 74439924,
+          "filename": "DSG-01_A10-R3_Go-1.26.12-windows-x64.zip",
+          "sha256": "fb238879f6d25d0cfb702ca48b6d6f80c092ff0664ed0f381b7316c0ce329747"
+        },
+        {
+          "bytes": 49632366,
+          "filename": "DSG-01_A07_sqlc-NOPG-Correspondence.zip",
+          "sha256": "a6c0a26d54cb13a7bd2c06eaa1bfb457fd3a33050e805399a1e1079dba526d8e"
+        },
+        {
+          "bytes": 26609100,
+          "filename": "DSG-01_A07_sqlc-NOPG-windows-x64.zip",
+          "sha256": "9ffb93e37727e9b26ba42446b86a59a650b0b9f09333a9d33b7e5c0848c06e1a"
+        }
+      ],
+      "compliance": {
+        "bytes": 1925446,
+        "filename": "DSG-01_Release-Compliance_v1.0.0.zip",
+        "sha256": "91da9a0daacd5bdedfad839c7febcb2d3af81126c5ccdc88c48fcf8093c0577c"
+      },
+      "name": "Windows sqlc SQLite Go",
+      "non_companion_bytes": 185138366,
+      "scope": "Native generator + consumer compiler; no WASM reconstruction normally",
+      "total_bytes": 187063812
+    },
+    {
+      "asset_ids": [
+        15,
+        18,
+        19
+      ],
+      "assets": [
+        {
+          "bytes": 49632366,
+          "filename": "DSG-01_A07_sqlc-NOPG-Correspondence.zip",
+          "sha256": "a6c0a26d54cb13a7bd2c06eaa1bfb457fd3a33050e805399a1e1079dba526d8e"
+        },
+        {
+          "bytes": 264911226,
+          "filename": "DSG-01_A08_SQLite-WASM-Minimal-Tool-Sources.zip",
+          "sha256": "64fdae21b27d6844de15de4169d6dec52e6021eb85f424177d75aeb8167c5d6b"
+        },
+        {
+          "bytes": 55698052,
+          "filename": "DSG-01_A08_SQLite-WASM-Minimal-Tools-linux-x64.zip",
+          "sha256": "60dc0cacec001b3038d9cb7e88f0d04ee21ca7407c658233f5b503d7e11b5a45"
+        }
+      ],
+      "compliance": {
+        "bytes": 1925446,
+        "filename": "DSG-01_Release-Compliance_v1.0.0.zip",
+        "sha256": "91da9a0daacd5bdedfad839c7febcb2d3af81126c5ccdc88c48fcf8093c0577c"
+      },
+      "name": "SQLite WASM reconstruction",
+      "non_companion_bytes": 370241644,
+      "scope": "Optional Debian 13 AMD64 build-only, declared OS baseline",
+      "total_bytes": 372167090
+    },
+    {
+      "asset_ids": [
+        1,
+        12,
+        14
+      ],
+      "assets": [
+        {
+          "bytes": 37179757,
+          "filename": "DSG-01_A10-R4_A01-Python-Correspondence.zip",
+          "sha256": "2c5168c23cc47c7c890e28d2ed5b571fc7439a3d03207015e824df983d601a65"
+        },
+        {
+          "bytes": 16555434,
+          "filename": "DSG-01_A06_D02-Wheelhouse-windows-x64.zip",
+          "sha256": "2cd452478a6e0efa02420e1d5aca109fd241a572cae3fc6c51c4bcfcc8935efb"
+        },
+        {
+          "bytes": 52938870,
+          "filename": "DSG-01_A10-R4_OpenAPI-Correspondence.zip",
+          "sha256": "cc14bd7c8c3127d9981e2d843aa45bcbdcb419f7c6c7569c95c5bec23376baa2"
+        }
+      ],
+      "compliance": {
+        "bytes": 1925446,
+        "filename": "DSG-01_Release-Compliance_v1.0.0.zip",
+        "sha256": "91da9a0daacd5bdedfad839c7febcb2d3af81126c5ccdc88c48fcf8093c0577c"
+      },
+      "name": "Windows D02 compatible stock host",
+      "non_companion_bytes": 106674061,
+      "scope": "Only independently supplied compatible stock CP312 host; no shipped MSVC CRT; not GNU CP314 lane",
+      "total_bytes": 108599507
+    },
+    {
+      "asset_ids": [
+        3
+      ],
+      "assets": [
+        {
+          "bytes": 155926,
+          "filename": "DSG-01_A05_Cog-3.6.1-MIT.zip",
+          "sha256": "28a574dc970371137d7177e9e1fb0926309046c1c08c4bf80a5a5f52e14742a6"
+        }
+      ],
+      "compliance": {
+        "bytes": 1925446,
+        "filename": "DSG-01_Release-Compliance_v1.0.0.zip",
+        "sha256": "91da9a0daacd5bdedfad839c7febcb2d3af81126c5ccdc88c48fcf8093c0577c"
+      },
+      "name": "DSG-01_A05_Cog-3.6.1-MIT.zip standalone",
+      "non_companion_bytes": 155926,
+      "scope": "Existing compatible CP312 AMD64 supplied by recipient; no external Python packages; optional Factory CP312 route group above.",
+      "total_bytes": 2081372
+    },
+    {
+      "asset_ids": [
+        7
+      ],
+      "assets": [
+        {
+          "bytes": 355794,
+          "filename": "DSG-01_A05_Lark-1.3.1-MIT-Core.zip",
+          "sha256": "0047522ac71c944c156b73b6ddf4c5cda49d6c0097ebddd434f7aceafb917b05"
+        }
+      ],
+      "compliance": {
+        "bytes": 1925446,
+        "filename": "DSG-01_Release-Compliance_v1.0.0.zip",
+        "sha256": "91da9a0daacd5bdedfad839c7febcb2d3af81126c5ccdc88c48fcf8093c0577c"
+      },
+      "name": "DSG-01_A05_Lark-1.3.1-MIT-Core.zip standalone",
+      "non_companion_bytes": 355794,
+      "scope": "Existing compatible CP312 AMD64 supplied by recipient; no external Python packages; optional Factory CP312 route group above.",
+      "total_bytes": 2281240
+    }
+  ],
+  "repository": "mthomasrn-afk/Software-Factory",
+  "total_bytes": 1614458384
+}

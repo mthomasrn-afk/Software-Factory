@@ -1,0 +1,7 @@
+# [[[cog
+# import json, pathlib
+# spec = json.loads(pathlib.Path("spec.json").read_text())
+# cog.outl("LOCATIONS = " + repr(tuple(spec["locations"])))
+# ]]]
+# stale output
+# [[[end]]]
