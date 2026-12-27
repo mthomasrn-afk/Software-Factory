@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0-a12-candidate",
+  "version": "1.0.0-a12-admitted",
   "release": "https://github.com/mthomasrn-afk/Software-Factory/releases/tag/dsg-01-v1.0.0",
   "frozen_inventory_sha256": "7c7944ce1f53e448a3f361e485acce835ab4bab0df6c0d4037d650af31c47564",
   "operation_profiles": {
@@ -20,7 +20,7 @@
             "DSG-01_A10-R4_A01-Python-Correspondence.zip",
             "DSG-01_A10-R4_OpenAPI-Correspondence.zip"
           ],
-          "availability": "CANDIDATE_EXECUTION"
+          "availability": "OPERATIONALLY_ACCEPTED"
         },
         "cog": {
           "acquisition_group": "Linux Python five-product",
@@ -34,7 +34,7 @@
             "DSG-01_A10-R4_A01-Python-Correspondence.zip",
             "DSG-01_A10-R4_OpenAPI-Correspondence.zip"
           ],
-          "availability": "CANDIDATE_EXECUTION"
+          "availability": "OPERATIONALLY_ACCEPTED"
         },
         "libcst": {
           "acquisition_group": "Linux Python five-product",
@@ -48,7 +48,7 @@
             "DSG-01_A10-R4_A01-Python-Correspondence.zip",
             "DSG-01_A10-R4_OpenAPI-Correspondence.zip"
           ],
-          "availability": "CANDIDATE_EXECUTION"
+          "availability": "OPERATIONALLY_ACCEPTED"
         },
         "lark": {
           "acquisition_group": "Linux Python five-product",
@@ -99,7 +99,7 @@
             "DSG-01_A07_sqlc-NOPG-Correspondence.zip",
             "DSG-01_A10-R3_Go-1.26.12-Source.zip"
           ],
-          "availability": "CANDIDATE_EXECUTION"
+          "availability": "OPERATIONALLY_ACCEPTED"
         }
       },
       "host_prerequisite": "Ubuntu 24.04 x86_64; glibc/loader; POSIX shell/coreutils; GNU CP312"
@@ -127,7 +127,7 @@
             "DSG-01_A10-R4_OpenAPI-Correspondence.zip",
             "DSG-01_A10-R5_Windows-x64_GNU-UCRT_Source_Companion.zip"
           ],
-          "availability": "CANDIDATE_EXECUTION"
+          "availability": "OPERATIONALLY_ACCEPTED"
         },
         "cog": {
           "acquisition_group": "Windows GNU Python five-product",
@@ -147,7 +147,7 @@
             "DSG-01_A10-R4_OpenAPI-Correspondence.zip",
             "DSG-01_A10-R5_Windows-x64_GNU-UCRT_Source_Companion.zip"
           ],
-          "availability": "CANDIDATE_EXECUTION"
+          "availability": "OPERATIONALLY_ACCEPTED"
         },
         "libcst": {
           "acquisition_group": "Windows GNU Python five-product",
@@ -167,7 +167,7 @@
             "DSG-01_A10-R4_OpenAPI-Correspondence.zip",
             "DSG-01_A10-R5_Windows-x64_GNU-UCRT_Source_Companion.zip"
           ],
-          "availability": "CANDIDATE_EXECUTION"
+          "availability": "OPERATIONALLY_ACCEPTED"
         },
         "lark": {
           "acquisition_group": "Windows GNU Python five-product",
@@ -230,7 +230,7 @@
             "DSG-01_A07_sqlc-NOPG-Correspondence.zip",
             "DSG-01_A10-R3_Go-1.26.12-Source.zip"
           ],
-          "availability": "CANDIDATE_EXECUTION"
+          "availability": "OPERATIONALLY_ACCEPTED"
         }
       },
       "host_prerequisite": "Windows Server 2022 x64, Zstandard-capable native tar; GNU CP314"
@@ -303,5 +303,12 @@
     "VALIDATION_FAILED"
   ],
   "compliance_asset": "DSG-01_Release-Compliance_v1.0.0.zip",
-  "third_party_notice_and_source_policy": "Published source companions are a separate recipient/reconstruction plan, not automated runtime downloads. No dissemination of generated output licensed here."
+  "third_party_notice_and_source_policy": "Published source companions are a separate recipient/reconstruction plan, not automated runtime downloads. No dissemination of generated output licensed here.",
+  "admission": {
+    "disposition": "ACCEPT_BOUNDED",
+    "accepted_commit": "c2d9d7c14790deabc31b3852d764565ac1aacd7e",
+    "accepted_tree": "f1813d109fbdcc770e44e6dfdf812d7a90f86d10",
+    "native_evidence": "https://github.com/mthomasrn-afk/Evaluation-Sandbox/actions/runs/52032763875",
+    "scope": "Fixed representative four-operation composition only; independent-operation plans are discovery only, not qualified general execution. Existing native defaults remain."
+  }
 }
